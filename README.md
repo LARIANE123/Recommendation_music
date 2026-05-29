@@ -1,4 +1,4 @@
-# 🎵 Music Recommendation System
+# Music Recommendation System
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/sepanta007/Music_Recommendation/blob/master/LICENSE)
